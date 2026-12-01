@@ -1,0 +1,935 @@
+{
+  "Navbar": {
+    "home": "Accueil",
+    "assistant": "Assistant IA",
+    "contact": "Contact",
+    "admin": "Administration",
+    "language": "Langue",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "Hero": {
+    "platform": "PLATEFORME D'AGENTS IA POUR ENTREPRISES",
+    "title": "Transformez vos processus métier en",
+    "highlight": "agents IA intelligents.",
+    "description": "A2MCP by Valopt aide les entreprises à connecter leurs outils, leurs connaissances et leurs agents IA afin de créer des processus de travail plus intelligents et plus efficaces.",
+    "bookDemo": "Réserver une démo",
+    "agents": {
+      "customerSupport": "Agent de support client",
+      "workspace": "Espace de travail des agents IA",
+      "connectedTools": "Outils connectés",
+      "aiAgent": "Agent IA",
+      "workflow": "Flux de travail IA prêt"
+    },
+    "availableAgents": "Agents IA disponibles"
+  },
+  "Solutions": {
+    "label": "Une plateforme. Toutes les solutions.",
+    "heading": "Votre main-d'œuvre moderne,",
+    "highlight": "réinventée par Valopt AI.",
+    "items": {
+      "customerSupport": {
+        "title": "Support client",
+        "benefit": "Résolution instantanée sur plusieurs canaux.",
+        "problem": "Les données cloisonnées limitent le contexte.",
+        "chartTitle": "Résolution instantanée (90 %)",
+        "instantResolution": "Résolution instantanée",
+        "manualSupport": "Support manuel"
+      },
+      "salesAssistant": {
+        "title": "Assistant commercial",
+        "benefit": "Qualification et notation automatisées des prospects.",
+        "problem": "La prospection manuelle est irrégulière et lente.",
+        "chartTitle": "Entonnoir de qualification des prospects"
+      },
+      "businessInsights": {
+        "title": "Analyses commerciales",
+        "benefit": "Prévoyez les ruptures de stock avant qu'elles ne surviennent.",
+        "problem": "Les données logistiques fragmentées entraînent des retards.",
+        "chartTitle": "Prévision des ruptures de stock"
+      },
+      "complianceOps": {
+        "title": "Opérations de conformité",
+        "benefit": "Audit et conformité automatisés 24 h/24 et 7 j/7.",
+        "problem": "Les processus manuels créent des lacunes en matière de conformité.",
+        "auditingScore": "Score d'audit",
+        "automation": "Automatisation",
+        "zeroErrors": "Zéro erreur"
+      }
+    },
+    "benefitLabel": "Avantage : ",
+    "problemLabel": "Problème : "
+  },
+  "BusinessIntelligence": {
+    "label": "Intelligence d'affaires",
+    "titleStart": "Transformez",
+    "highlight1": "les décisions intelligentes en",
+    "middle": "croissance",
+    "highlight2": "mesurable de votre entreprise.",
+    "description": "Mesurez l'impact concret de la mise en œuvre d'une main-d'œuvre autonome grâce au suivi intégré des performances.",
+    "stats": {
+      "autoResolution": {
+        "value": "85%",
+        "label": "Résolution automatique",
+        "description": "Des tickets résolus sans intervention humaine"
+      },
+      "efficiency": {
+        "value": "4.2x",
+        "label": "Gain d'efficacité",
+        "description": "Plus rapide que les processus traditionnels"
+      }
+    },
+    "workflow": {
+      "customerMessage": "Je souhaite vérifier le statut de ma réservation",
+      "aiAgent": "Agent IA",
+      "ticketTitle": "Ticket n°1024 : Vérification du statut de réservation",
+      "status": "Statut :",
+      "confirmed": "CONFIRMÉ",
+      "creationDate": "Date de création :",
+      "assignedAgent": "Agent assigné :",
+      "customer": "Client :",
+      "customerName": "Sarah J.",
+      "timeAgo": "Il y a 12 min",
+      "summary": "Résumé",
+      "ticketSummary": "Informations du client vérifiées. Statut actuel : confirmé (siège 4A). E-mail de confirmation envoyé.",
+      "connectedTools": "Outils connectés",
+      "ticketSubmitted": "Ticket soumis",
+      "agentActions": "Actions d'assistance de l'agent"
+    },
+    "response": {
+      "title": "Options de réponse",
+      "summarize": "Résumer le ticket",
+      "suggest": "Suggérer une réponse",
+      "generateEmail": "Générer un e-mail",
+      "close": "Fermer la réponse",
+      "typing": "Saisie en cours…",
+      "demoReply": "Réponse de démonstration",
+      "askLabel": "Posez-moi une question",
+      "placeholder": "Posez-moi une question...",
+      "send": "Envoyer",
+      "replies": {
+        "summarize": "Sarah J. a demandé le statut de sa réservation. Celle-ci est confirmée (siège 4A) et un e-mail de confirmation a été envoyé.",
+        "suggest": "Bonjour Sarah, votre réservation est confirmée et votre siège est le 4A. Puis-je vous aider pour autre chose ?",
+        "email": "Objet : Votre réservation est confirmée\n\nBonjour Sarah,\nVotre réservation est confirmée. Siège : 4A.\n\nMerci !",
+        "seat": "Le siège indiqué sur le ticket n°1024 est le 4A.",
+        "emailSent": "Un e-mail de confirmation a été envoyé au client.",
+        "confirmed": "Le ticket n°1024 est confirmé (siège 4A).",
+        "customerName": "Le client associé à ce ticket est Sarah J.",
+        "fallback": "Cette démonstration contient uniquement les informations du ticket n°1024. Essayez de demander le statut de la réservation ou le numéro de siège."
+      }
+    }
+  },
+  "Sandbox": {
+    "greeting": "Bonjour ! Je suis le cœur IA de Valopt. Posez-moi vos questions ou essayez l'une des suggestions ci-dessous.",
+    "quickPrompts": {
+      "summary": "Lire mon résumé",
+      "coldEmail": "Commencer un brouillon d'e-mail de prospection",
+      "securityTickets": "Analyser mes tickets de sécurité",
+      "turnOffMic": "Désactiver le microphone"
+    },
+    "microphoneOff": "Le microphone est désactivé.",
+    "voiceNotSupported": "La saisie vocale n'est pas prise en charge par ce navigateur. Essayez Chrome ou Edge.",
+    "liveSandbox": "Bac à sable en direct",
+    "titleStart": "Découvrez la",
+    "titleHighlight1": "Puissance",
+    "titleMiddle": "Explorez les",
+    "titleHighlight2": "Possibilités",
+    "description": "Testez le cœur IA de Valopt en temps réel. Découvrez comment il comprend, réfléchit et fournit des résultats instantanément.",
+    "assistantName": "Cœur IA Valopt",
+    "live": "EN DIRECT",
+    "listening": "Écoute en cours…",
+    "voiceAssistantActive": "Assistant vocal actif",
+    "thinking": "Réflexion en cours…",
+    "inputPlaceholder": "Posez une question : résumer, classer, rédiger, analyser…",
+    "send": "Envoyer",
+    "turnOnMicrophone": "Activer le microphone",
+    "turnOffMicrophone": "Désactiver le microphone",
+    "errorPrefix": "Erreur :"
+  },
+  "DataToResults": {
+    "label": "Des données aux résultats",
+    "titleStart": "De vos",
+    "titleHighlight1": "Données",
+    "titleMiddle": "aux",
+    "titleHighlight2": "Résultats commerciaux",
+    "description": "Votre IA apprend à connaître votre entreprise, comprend chaque demande, agit et s'améliore continuellement à chaque interaction.",
+    "steps": {
+      "connectData": {
+        "title": "Connecter les données",
+        "text": "Synchronisez votre CRM, vos documents et votre centre d'aide grâce à des intégrations natives."
+      },
+      "trainAgent": {
+        "title": "Former l'agent",
+        "text": "Notre moteur apprend le ton de votre marque et vos politiques en quelques minutes, et non en plusieurs semaines."
+      },
+      "deployChannels": {
+        "title": "Déployer sur les canaux",
+        "text": "Lancez votre agent sur le Web, WhatsApp, par e-mail ou sur Slack en un seul clic."
+      },
+      "monitorImprove": {
+        "title": "Surveiller et améliorer",
+        "text": "Les analyses en temps réel vous aident à optimiser continuellement les performances de vos agents."
+      }
+    }
+  },
+  "AgentsCarousel": {
+    "label": "Agents IA A2mcp",
+    "title": "Une plateforme. Plusieurs agents.",
+    "highlight": "Des possibilités illimitées.",
+    "description": "Une automatisation plus intelligente. Une intelligence proche de l'humain. Un véritable impact commercial.",
+    "carouselLabel": "Agents IA A2mcp",
+    "featured": "À la une",
+    "outcomeLabel": "Résultat :",
+    "previousAgent": "Agent précédent",
+    "nextAgent": "Agent suivant",
+    "inFocus": "mis en avant",
+    "agents": {
+      "support": {
+        "tag": "Assistance",
+        "title": "Agent d'assistance A2mcp",
+        "text": "Résout les problèmes des clients par chat, e-mail et téléphone tout en respectant le ton de votre marque et les règles d'escalade.",
+        "chips": [
+          "Résolution des tickets multicanaux",
+          "Escalade intelligente et respect des SLA"
+        ],
+        "outcome": "Des premières réponses plus rapides et moins de tickets transmis à votre équipe."
+      },
+      "voice": {
+        "tag": "Voix",
+        "title": "Agent vocal A2mcp",
+        "text": "Gère les conversations vocales en temps réel avec un échange naturel, une compréhension des émotions et des réponses instantanées.",
+        "chips": [
+          "Appels clients et remplacement du SVI",
+          "Qualification des prospects par téléphone"
+        ],
+        "outcome": "Chaque appel reçoit une réponse, 24 h/24 et 7 j/7, sans temps d'attente."
+      },
+      "document": {
+        "tag": "Documents",
+        "title": "Agent documentaire A2mcp",
+        "text": "Téléversez des contrats, des manuels ou des politiques et laissez A2mcp les analyser, les résumer et en extraire les informations essentielles instantanément.",
+        "chips": [
+          "Appels clients et remplacement du SVI",
+          "Qualification des prospects par téléphone"
+        ],
+        "outcome": "Plus de recherches manuelles grâce à des réponses précises tenant compte du contexte."
+      },
+      "booking": {
+        "tag": "Réservations",
+        "title": "Agent de réservation A2mcp",
+        "text": "Gère les rendez-vous de bout en bout en vérifiant les disponibilités, en confirmant les créneaux et en traitant automatiquement les modifications.",
+        "chips": [
+          "Planification des rendez-vous",
+          "Reprogrammations et rappels"
+        ],
+        "outcome": "Moins de rendez-vous manqués et un calendrier qui se remplit automatiquement."
+      },
+      "knowledge": {
+        "tag": "Connaissances",
+        "title": "Agent de connaissances A2mcp",
+        "text": "Transforme votre wiki, votre centre d'aide et vos documents internes en réponses instantanées pour vos clients et vos équipes.",
+        "chips": [
+          "Recherche et questions-réponses du support interne",
+          "Assistant pour les politiques, le wiki et la conformité"
+        ],
+        "outcome": "Des réponses cohérentes directement issues de vos propres sources."
+      }
+    }
+  },
+  "BuildSmarterAI": {
+    "brandLabel": "A2mcp AI 360",
+    "titleStart": "Créez une IA",
+    "titleHighlight1": "plus intelligente.",
+    "titleMiddle": "Transformez votre",
+    "titleHighlight2": "entreprise.",
+    "description": "Glissez, connectez et déployez visuellement des agents autonomes. Aucun code requis. Reliez vos sources de données, moteurs de raisonnement et canaux de diffusion en quelques minutes.",
+    "features": {
+      "workflow": {
+        "title": "Espace de travail visuel",
+        "text": "Connectez les agents par glisser-déposer"
+      },
+      "templates": {
+        "title": "Modèles d'agents prédéfinis",
+        "text": "Commencez avec plus de 50 modèles prêts à l'emploi"
+      },
+      "testing": {
+        "title": "Itération et tests en direct",
+        "text": "Testez dans le bac à sable avant le déploiement"
+      }
+    },
+    "builderTitle": "A2mcp Builder : Espace de travail des agents",
+    "nodes": {
+      "dataInput": {
+        "title": "Entrée de données",
+        "subtitle": "CRM / BD / API"
+      },
+      "aiCore": {
+        "title": "Cœur de l'agent IA",
+        "subtitle": "Moteur de raisonnement"
+      },
+      "delivery": {
+        "title": "Diffusion",
+        "subtitle": "Slack / E-mail / BD"
+      },
+      "toolCalls": {
+        "title": "Appels d'outils",
+        "subtitle": "MCP / REST / SDK"
+      }
+    },
+    "active": "Actif",
+    "connectedStatus": "4 nœuds connectés · Prêt à être déployé",
+    "deploy": "Déployer"
+  },
+  "A2mcpDashboard": {
+    "dashboard": "Tableau de bord A2MCP",
+    "titleStart": "Surveillez",
+    "titleHighlight1": "Chaque agent.",
+    "titleMiddle": "En",
+    "titleHighlight2": "Temps réel.",
+    "description": "La plateforme A2MCP connecte vos agents à tous les outils Model Context Protocol, avec une visibilité et un contrôle complets.",
+    "controlCenter": "Centre de contrôle A2MCP",
+    "live": "En direct",
+    "lastSync": "Dernière synchronisation :",
+    "justNow": "à l'instant",
+    "refreshData": "Actualiser les données",
+    "stats": {
+      "activeAgents": "Agents actifs",
+      "mcpCalls": "Appels d'outils MCP",
+      "avgResponse": "Temps de réponse moyen",
+      "successRate": "Taux de réussite",
+      "thisWeek": "cette semaine"
+    },
+    "table": {
+      "agent": "Agent",
+      "type": "Type",
+      "status": "Statut",
+      "mcpCalls": "Appels MCP",
+      "success": "Réussite",
+      "avgTime": "Temps moyen"
+    },
+    "statuses": {
+      "running": "En cours",
+      "queued": "En attente",
+      "completed": "Terminé"
+    },
+    "agents": {
+      "support": {
+        "name": "Agent d'assistance n°12",
+        "type": "Assistance client"
+      },
+      "compliance": {
+        "name": "Bot de conformité n°3",
+        "type": "Opérations de conformité"
+      },
+      "data": {
+        "name": "Synthèse de données n°7",
+        "type": "Synthèse de données"
+      },
+      "workforce": {
+        "name": "Bot de gestion des effectifs n°5",
+        "type": "Effectifs IA"
+      }
+    }
+  },
+  "IntegrationsSection": {
+    "label": "Intégrations fluides",
+    "titleStart": "Connectez",
+    "titleHighlight1": "Tout.",
+    "titleMiddle": "Automatisez",
+    "titleHighlight2": "Tout.",
+    "description": "Valopt se connecte nativement à plus de 200 outils d'entreprise, bases de données et API, afin que vos agents disposent du contexte nécessaire dès le premier jour.",
+    "integrations": {
+      "supportDesk": "Service d'assistance",
+      "projectPlanning": "Planification de projets",
+      "cloudPlatform": "Plateforme cloud",
+      "aiAssistant": "Assistant IA",
+      "dataWarehouse": "Entrepôt de données",
+      "docsNotes": "Documents et notes",
+      "documentDatabase": "Base de données documentaire",
+      "languageModels": "Modèles de langage",
+      "aiAgents": "Agents IA",
+      "teamChat": "Messagerie d'équipe",
+      "devops": "DevOps",
+      "deployments": "Déploiements",
+      "marketingCrm": "CRM marketing",
+      "aiModels": "Modèles IA",
+      "issueTracking": "Suivi des problèmes",
+      "spreadsheets": "Feuilles de calcul",
+      "marketplace": "Place de marché",
+      "salesCloud": "Cloud commercial",
+      "salesPipeline": "Pipeline commercial",
+      "sqlDatabase": "Base de données SQL"
+    }
+  },
+  "EnterpriseSection": {
+    "label": "Prêt pour les entreprises",
+    "titleStart": "Conçu pour",
+    "titleHighlight": "la fiabilité et l'évolutivité",
+    "description": "Conçu selon les principes de transparence et de sécurité. Vos données restent toujours les vôtres.",
+    "cards": {
+      "privacy": {
+        "title": "Confidentialité des données",
+        "text": "Nous utilisons des grands modèles de langage propriétaires de niveau entreprise, avec une politique stricte de conservation zéro. Vos données privées ne sont jamais utilisées pour l'entraînement externe, garantissant ainsi leur confidentialité.",
+        "stats": {
+          "retention": "Conservation des données",
+          "privateLlm": "LLM privé"
+        }
+      },
+      "compliance": {
+        "title": "Conformité",
+        "text": "Entièrement conforme aux normes internationales RGPD et SOC2 Type II. Nous sommes vérifiés pour répondre aux exigences réglementaires les plus strictes.",
+        "stats": {
+          "incidents": "Incidents de non-conformité",
+          "regulatory": "Conformité réglementaire"
+        }
+      },
+      "oversight": {
+        "title": "Supervision humaine",
+        "text": "Des contrôles avec intervention humaine pour les actions critiques. Vous gardez toujours le contrôle et définissez précisément quand et comment l'IA intervient.",
+        "stats": {
+          "criticalActions": "Actions critiques autonomes",
+          "approval": "Approbation humaine"
+        }
+      }
+    },
+    "artLabels": {
+      "gdpr": "RGPD",
+      "soc2": "SOC2",
+      "typeII": "Type II",
+      "auditLogs": "Journaux d'audit",
+      "securityPolicies": "Politiques de sécurité",
+      "vendorAssessments": "Évaluations des fournisseurs",
+      "regulatoryData": "Données réglementaires",
+      "aiPaths": "PARCOURS IA",
+      "humanPaths": "PARCOURS HUMAINS",
+      "humanOverride": "Voie de remplacement humain obligatoire",
+      "approve": "APPROUVER",
+      "decisionPoint": "POINT DE DÉCISION"
+    }
+  },
+  "ImpactSection": {
+    "label": "Performances en temps réel",
+    "titleStart": "Un impact prouvé pour les",
+    "titleHighlight": "équipes",
+    "titleEnd": "axées sur la croissance",
+    "description": "Rejoignez les équipes qui améliorent l'engagement, réduisent les délais de résolution et développent leur assistance grâce à Valopt AI.",
+    "stats": {
+      "engagement": {
+        "category": "Engagement",
+        "label": "Hausse de l'engagement",
+        "note": "Secteur : 50-70 %"
+      },
+      "resolution": {
+        "category": "Résolution",
+        "label": "Résolution instantanée",
+        "note": "Par rapport à une assistance humaine uniquement"
+      },
+      "conversion": {
+        "category": "Conversion",
+        "label": "Hausse des conversions",
+        "note": "15 $ par demande évitée"
+      },
+      "support": {
+        "category": "Assistance",
+        "label": "Assistance mondiale",
+        "note": "942 réponses"
+      }
+    }
+  },
+  "CtaSection": {
+    "label": "Commencez votre parcours",
+    "title": "Prêt à dominer votre marché ?",
+    "highlight": "Parlons stratégie.",
+    "description": "Rejoignez des centaines d'entreprises visionnaires qui construisent l'avenir du travail avec Valopt AI.",
+    "bookDemo": "Réserver une démo",
+    "talkSales": "Contacter l'équipe commerciale",
+    "perks": {
+      "noCard": "Aucune carte bancaire requise",
+      "trial": "Essai gratuit de 14 jours",
+      "cancel": "Annulez à tout moment"
+    }
+  },
+  "ContactInfo": {
+    "sectionLabel": "Coordonnées",
+    "emailUs": "Envoyez-nous un e-mail",
+    "linkedin": "LinkedIn",
+    "headquarters": "Siège social",
+    "phone": "Téléphone"
+  },
+  "Contact": {
+    "heading": "Restons en contact",
+    "formTitle": "Envoyez-nous un message",
+    "formDescription": "Remplissez le formulaire et un membre de notre équipe vous répondra dans un délai d'un jour ouvrable.",
+    "fullName": "Nom complet",
+    "company": "Entreprise",
+    "workEmail": "E-mail professionnel",
+    "yourRole": "Votre fonction",
+    "areaOfInterest": "Domaine d'intérêt",
+    "selectOption": "Sélectionnez une option",
+    "tellChallenge": "Parlez-nous de votre défi",
+    "namePlaceholder": "Votre nom complet",
+    "companyPlaceholder": "Nom de l'entreprise",
+    "emailPlaceholder": "vous@entreprise.com",
+    "rolePlaceholder": "Directeur des données",
+    "messagePlaceholder": "Décrivez votre situation actuelle, les données dont vous disposez et les résultats commerciaux que vous souhaitez atteindre...",
+    "sendMessage": "Envoyer le message",
+    "sending": "Envoi en cours...",
+    "messageSent": "Message envoyé",
+    "messageSuccess": "Merci de nous avoir contactés. Nous vous répondrons dans un délai d'un jour ouvrable.",
+    "sendError": "Impossible d'envoyer le message.",
+    "genericError": "Une erreur s'est produite. Veuillez réessayer.",
+    "discoveryCall": "Réserver un appel découverte",
+    "discoveryDescription": "30 minutes avec l'un de nos spécialistes en IA. Aucune préparation nécessaire ; venez avec vos questions.",
+    "scheduleCall": "Planifier un appel",
+    "whatHappensNext": "Que se passe-t-il ensuite ?",
+    "steps": {
+      "review": {
+        "title": "Nous examinons votre message",
+        "description": "Dans les 4 heures ouvrables"
+      },
+      "intro": {
+        "title": "Appel de présentation planifié",
+        "description": "Avec l'un des membres expérimentés de notre équipe"
+      },
+      "proposal": {
+        "title": "Proposition personnalisée",
+        "description": "Adaptée à votre situation particulière"
+      }
+    },
+    "areas": {
+      "aiStrategy": "Stratégie et conseil en IA",
+      "automation": "Automatisation des processus",
+      "dataEngineering": "Ingénierie des données",
+      "machineLearning": "Apprentissage automatique",
+      "customerExperience": "IA pour l'expérience client",
+      "other": "Autre"
+    },
+    "modal": {
+      "meetingDuration": "Réunion de 30 minutes",
+      "requestReceived": "Demande reçue !",
+      "bookTitle": "Réserver un appel découverte",
+      "close": "Fermer la fenêtre",
+      "thankYou": "Merci pour votre réservation !",
+      "successMessage": "Votre demande d'appel découverte a bien été reçue. Notre équipe examinera la date et l'heure souhaitées et vous contactera pour confirmer le rendez-vous.",
+      "done": "Terminé",
+      "description": "Planifiez 30 minutes avec l'un de nos spécialistes en IA. Aucune préparation n'est nécessaire. Venez avec vos questions et vos idées.",
+      "chooseDate": "Choisissez la date souhaitée",
+      "chooseTime": "Choisissez l'heure souhaitée",
+      "selectTime": "Sélectionnez une heure",
+      "timezone": "Les horaires sont affichés dans votre fuseau horaire local.",
+      "discussion": "De quoi souhaitez-vous discuter ?",
+      "messagePlaceholder": "Décrivez brièvement vos besoins en matière d'IA...",
+      "submitting": "Envoi de la demande...",
+      "requestCall": "Demander un appel découverte",
+      "confirmationNote": "L'heure de votre rendez-vous sera confirmée par notre équipe.",
+      "bookingError": "Impossible de réserver votre appel."
+    }
+  },
+  "GlobalPresence": {
+    "badge": "Présence mondiale",
+    "heading": "Où nous trouver",
+    "headquarters": "Siège social",
+    "globalNetwork": "Réseau mondial",
+    "paris": "Paris",
+    "worldwide": "Présence internationale",
+    "parisDescription": "Le Plessis-Robinson, Hauts-de-Seine, France",
+    "worldwideDescription": "Notre réseau se développe rapidement au-delà des frontières. Nous créons continuellement de nouvelles connexions internationales afin de proposer nos solutions à nos partenaires et clients dans le monde entier.",
+    "parisImageAlt": "Tour Eiffel et Seine au crépuscule à Paris",
+    "globalImageAlt": "Main touchant une carte du monde lumineuse avec des connexions réseau",
+    "parisFlagAlt": "Drapeau français",
+    "indiaFlagAlt": "Drapeau indien"
+  },
+  "ContactInfoBar": {
+    "emailUs": "Envoyez-nous un e-mail",
+    "linkedin": "LinkedIn",
+    "headquarters": "Siège social",
+    "phone": "Téléphone"
+  },
+  "FAQ": {
+    "badge": "Questions fréquentes",
+    "heading": "Questions courantes",
+    "items": [
+      {
+        "question": "Qu'est-ce qu'un assistant IA pour le support client ?",
+        "answer": "Un assistant IA est un outil logiciel spécialisé conçu pour simuler une conversation humaine et résoudre automatiquement les demandes des utilisateurs. Il utilise le traitement du langage naturel pour comprendre les intentions et fournir des réponses immédiates et précises aux besoins des clients."
+      },
+      {
+        "question": "Comment l'assistant IA améliore-t-il le support client ?",
+        "answer": "Il répond instantanément aux questions courantes, à toute heure, afin que votre équipe puisse se concentrer sur les cas complexes. Les délais de réponse diminuent, les réponses restent cohérentes et les clients obtiennent de l'aide sans attendre dans une file d'attente."
+      },
+      {
+        "question": "L'assistant IA peut-il travailler avec des équipes de support humain ?",
+        "answer": "Oui. Lorsqu'une question nécessite une intervention humaine, l'assistant transmet la conversation à votre équipe avec tout le contexte nécessaire, afin que les clients n'aient jamais à se répéter."
+      },
+      {
+        "question": "Quels canaux l'assistant IA prend-il en charge ?",
+        "answer": "Il peut fonctionner sur le chat de votre site web, par e-mail et sur les applications de messagerie que vos clients utilisent déjà. Tous les canaux partagent la même base de connaissances, garantissant des réponses cohérentes partout."
+      },
+      {
+        "question": "Est-il facile de configurer l'assistant IA ?",
+        "answer": "La configuration est rapide : connectez votre contenu d'aide, vérifiez les réponses de l'assistant et mettez-le en ligne. Notre équipe vous accompagne à chaque étape et reste disponible après le lancement."
+      }
+    ]
+  },
+  "AgentShowcase": {
+    "badge": "Agents intelligents ✦",
+    "heading": "Des agents pour développer vos ventes et renforcer l'engagement client au même endroit",
+    "planningTrip": "Agent IA planifiant un voyage",
+    "actions": "Actions de l'IA",
+    "planItinerary": "Planifier l'itinéraire",
+    "bookFlight": "Réserver un vol",
+    "setReminder": "Définir un rappel",
+    "taskCompleted": "Tâche terminée",
+    "chatPlaceholder": "Saisissez un message…",
+    "knowledgeBase": "Base de connaissances",
+    "knowledgeSources": [
+      "Livres blancs et documentation internes",
+      "Analyses sectorielles vérifiées",
+      "Guides techniques des produits"
+    ],
+    "syncing": "Synchronisation des mises à jour en direct",
+    "addKnowledgeSource": "Ajouter une source de connaissances",
+    "sources": [
+      "Site web",
+      "Fichier",
+      "Extrait",
+      "Salesforce",
+      "Confluence",
+      "Zendesk",
+      "Amazon S3",
+      "Notion",
+      "Google Drive"
+    ],
+    "knowledgeSynthesis": "Synthèse des connaissances",
+    "complete": "Terminé",
+    "orderHistory": "Historique des commandes",
+    "whiteTShirt": "T-shirt blanc",
+    "reorder": "COMMANDER À NOUVEAU",
+    "averageOrderValue": "Valeur moyenne des commandes ↗",
+    "increase": "Augmentation",
+    "curatorPick": "☆ Le choix de notre sélectionneur",
+    "recommendationTitle": "Recommandation basée sur votre achat récent",
+    "products": [
+      {
+        "name": "Sweat olive",
+        "description": "Polaire épaisse dans une teinte naturelle"
+      },
+      {
+        "name": "Sweat à capuche rose poudré",
+        "description": "Coupe décontractée et finition douce"
+      },
+      {
+        "name": "Pull bleu nuit",
+        "description": "Confort structuré et raffiné"
+      }
+    ],
+    "viewRecommendations": "Voir toutes les recommandations →",
+    "revisedDelivery": "Estimation de livraison mise à jour",
+    "delayedOrder": "Commande n°SHP-9284 retardée",
+    "nextStep": "Prochaine étape : mise à jour logistique",
+    "newDeliveryWindow": "Nouvelle période de livraison",
+    "consignmentId": "NUMÉRO D'EXPÉDITION",
+    "eta": "Livraison estimée",
+    "trackingEvents": [
+      {
+        "time": "21 octobre, 09:15",
+        "event": "Expédition logistique lancée"
+      },
+      {
+        "time": "22 octobre, 08:30",
+        "event": "Traité au centre de tri régional"
+      },
+      {
+        "time": "23 octobre, 11:30",
+        "event": "En route vers la destination finale"
+      }
+    ],
+    "autonomousValidation": "Validation autonome",
+    "verifyingInventory": "Vérification des stocks et de la disponibilité du transporteur…",
+    "inboundEngagement": "Nouvelle demande détectée",
+    "priorityInquiry": "Demande prioritaire concernant le calendrier de livraison",
+    "liveAgent": "Agent en direct",
+    "play": "▶ Lecture",
+    "pause": "❚❚ Pause",
+    "showAgent": "Afficher {name}",
+    "agents": {
+      "conversational": {
+        "name": "Agent conversationnel",
+        "messages": [
+          "Je recherche un itinéraire de 3 jours pour un séjour relaxant à la montagne",
+          "J'ai préparé pour vous une escapade paisible à la montagne ! Elle comprend du yoga au lever du soleil, des promenades guidées dans la nature et des séances de spa. Souhaitez-vous que je réserve le chalet ?",
+          "Cela semble parfait, veuillez procéder à la réservation !"
+        ]
+      },
+      "knowledge": {
+        "name": "Agent de connaissances",
+        "messages": [
+          "Bonjour ! Comment puis-je vous aider dans votre projet aujourd'hui ?",
+          "Quelles sont les principales évolutions que vous observez actuellement ?",
+          "Voici les principales évolutions que nous observons actuellement :"
+        ]
+      },
+      "recommendation": {
+        "name": "Agent de recommandation",
+        "messages": [
+          "Bienvenue ! Je suis votre assistant de recommandation de produits. Dites-moi ce que vous recherchez ou montrez-moi un produit qui vous plaît.",
+          "Je recherche un sweat confortable assorti à ma dernière commande.",
+          "Voici trois suggestions basées sur votre achat récent."
+        ]
+      },
+      "resolution": {
+        "name": "Agent de résolution",
+        "messages": [
+          "Ma commande n°SHP-9284 n'est pas arrivée. Elle aurait dû être livrée il y a deux jours.",
+          "J'ai identifié un retard à Jersey City en raison des conditions météorologiques."
+        ]
+      }
+    }
+  },
+  "BusinessKnowledge": {
+    "heading": "Fondé sur les connaissances de votre entreprise",
+    "subtitle": "Une IA qui connaît parfaitement votre entreprise",
+    "description": "Valopt apprend à partir de vos données, produits, services, politiques et flux de travail afin de fournir des réponses précises, pertinentes et parfaitement alignées sur vos objectifs et l'identité de votre marque.",
+    "searchLabel": "Que souhaitez-vous ?",
+    "searchPlaceholder": "Que souhaitez-vous ?",
+    "inputs": [
+      [
+        "Vos",
+        "données"
+      ],
+      [
+        "Vos",
+        "produits"
+      ],
+      [
+        "Vos",
+        "services"
+      ],
+      [
+        "Vos",
+        "politiques"
+      ],
+      [
+        "Vos",
+        "flux de travail"
+      ],
+      [
+        "Votre",
+        "identité de marque"
+      ]
+    ],
+    "results": [
+      [
+        "Réponses",
+        "précises"
+      ],
+      [
+        "Ton",
+        "cohérent"
+      ],
+      [
+        "Réponses",
+        "pertinentes"
+      ],
+      [
+        "Objectifs",
+        "alignés"
+      ],
+      [
+        "IA",
+        "fiable"
+      ],
+      [
+        "Résultats",
+        "commerciaux"
+      ]
+    ]
+  },
+  "KnowledgeCTA": {
+    "badge": "Moteur de connaissances pour les entreprises ✦",
+    "heading": "Prêt à activer votre",
+    "highlight": "moteur d'intelligence",
+    "description": "Commencez votre essai gratuit de 14 jours ou échangez avec notre expert en solutions IA pour élaborer un plan d'intégration personnalisé pour votre entreprise.",
+    "button": "Contacter l'équipe commerciale"
+  },
+  "Capabilities": {
+    "heading": "Une IA. Chaque interaction client prise en charge",
+    "description": "L'assistant IA Valopt interagit avec vos clients en ligne en comprenant leurs intentions, en répondant instantanément et en les guidant vers les réponses ou les produits adaptés.",
+    "features": [
+      [
+        "Détecteur",
+        "d'intentions NLP"
+      ],
+      [
+        "Analyseur",
+        "de sentiments"
+      ],
+      [
+        "Récupération",
+        "instantanée des connaissances"
+      ],
+      [
+        "Catalogue",
+        "de produits dynamique"
+      ],
+      [
+        "Moteur",
+        "de personnalisation"
+      ]
+    ],
+    "imageAlt": "Robot assistant IA de Valopt"
+  },
+  "HeroSection": {
+    "badge": "IA agentique prête pour l'entreprise ✦",
+    "headingStart": "Transformez votre site web en",
+    "headingHighlight": "moteur intelligent de vente et d'assistance",
+    "description": "Valopt déploie un assistant IA intelligent sur votre site web, entraîné à partir de vos données pour interagir avec vos clients.",
+    "bookDemo": "Réserver une démo →",
+    "chatGreeting": "Bonjour ! Comment puis-je vous aider aujourd'hui ?",
+    "chatReply": "Je souhaite une démonstration.",
+    "weeklySchedule": "Planning hebdomadaire",
+    "month": "Décembre 2026",
+    "strategySession": "Suggestion de session stratégique ✨",
+    "sessionDate": "11 déc., 14:00 - 15:30",
+    "sessionName": "Démo de l'assistant IA",
+    "productSuggestion": "Voici quelques produits qui pourraient vous plaire",
+    "products": {
+      "headphones": "Casque audio",
+      "watch": "Montre"
+    },
+    "customerImageAlt": "Cliente satisfaite utilisant son téléphone"
+  },
+  "Results": {
+    "headingStart": "Des résultats qui font évoluer votre",
+    "headingHighlight": "chiffre d'affaires",
+    "description": "Des résultats mesurables dès le premier jour, sans remplacer vos systèmes existants.",
+    "stats": {
+      "roi": {
+        "value": "340%",
+        "label": "Retour sur investissement moyen"
+      },
+      "resolution": {
+        "value": "94%",
+        "label": "Taux de résolution autonome"
+      },
+      "response": {
+        "value": "<2s",
+        "label": "Délai avant la première réponse"
+      },
+      "workload": {
+        "value": "75%",
+        "label": "Réduction de la charge de travail des agents"
+      }
+    }
+  },
+  "Workflow": {
+    "badge": "Comment Valopt fournit ses services ✦",
+    "heading": "Assistance intelligente",
+    "description": "Comprendre le workflow Valopt : de la demande à la solution",
+    "steps": {
+      "customerQuery": {
+        "title": "Demande du client",
+        "message": "J'ai besoin d'un ordinateur portable performant spécialement conçu pour les tâches de science des données. Il doit pouvoir traiter localement de grands ensembles de données et des modèles de deep learning.",
+        "voiceInput": "Saisie vocale",
+        "verified": "Vérifié"
+      },
+      "intent": {
+        "title": "Décomposition de l'intention",
+        "intentLabel": "Intention :",
+        "productSearch": "Recherche de produit",
+        "contextTokens": "Éléments de contexte :",
+        "tokens": [
+          "Science des données",
+          "Deep Learning",
+          "Grands ensembles de données"
+        ]
+      },
+      "selection": {
+        "title": "Moteur de sélection",
+        "description": "Analyse de 14 000 références… Évaluation des capacités GPU…"
+      },
+      "response": {
+        "title": "Réponse Valopt",
+        "note": "Détails de la recommandation",
+        "imageAlt": "Tour d'ordinateur et écran",
+        "recommendation": "Recommandation :",
+        "product": "Station de travail NVIDIA RTX 4090 16\", 64 Go de RAM, SSD 2 To."
+      }
+    }
+  },
+  "AdminLogin": {
+    "brandHeading": "Tout ce dont votre équipe a besoin, au même endroit.",
+    "brandDescription": "Consultez les demandes de démonstration, acceptez-les ou refusez-les et surveillez l'activité du bac à sable.",
+    "adminNotice": "Espace administrateur. Accès réservé aux personnes autorisées.",
+    "welcome": "Bon retour",
+    "description": "Connectez-vous pour accéder au tableau de bord administrateur.",
+    "email": "Adresse e-mail",
+    "emailPlaceholder": "admin@valopt.com",
+    "password": "Mot de passe",
+    "passwordPlaceholder": "Saisissez votre mot de passe",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "loginSuccess": "Connexion réussie !",
+    "openingDashboard": "Ouverture du tableau de bord",
+    "signingIn": "Connexion en cours",
+    "signIn": "Se connecter",
+    "backToWebsite": "Retour au site web",
+    "invalidCredentials": "Adresse e-mail ou mot de passe incorrect.",
+    "missingToken": "Le serveur n'a pas renvoyé de jeton de connexion.",
+    "backendError": "Impossible de se connecter au serveur. Veuillez vérifier que le serveur backend fonctionne sur le port 5000.",
+    "generalError": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "AdminDashboard": {
+    "brand": "A2MCP par Valopt",
+    "title": "Tableau de bord administrateur",
+    "refresh": "Actualiser les données",
+    "logout": "Déconnexion",
+    "welcome": "Bon retour 👋",
+    "description": "Voici un aperçu de vos demandes de démonstration.",
+    "stats": {
+      "demoRequests": "Demandes de démonstration",
+      "pending": "En attente",
+      "accepted": "Acceptées",
+      "sandboxConversations": "Conversations du bac à sable",
+      "today": "{count} aujourd'hui"
+    },
+    "requestsTitle": "Demandes de démonstration",
+    "searchPlaceholder": "Rechercher par nom ou e-mail",
+    "searchLabel": "Rechercher des demandes",
+    "filters": {
+      "all": "Toutes",
+      "pending": "En attente",
+      "accepted": "Acceptées",
+      "rejected": "Refusées"
+    },
+    "table": {
+      "name": "Nom",
+      "demoDate": "Date de démonstration",
+      "message": "Message",
+      "status": "Statut",
+      "actions": "Actions",
+      "sent": "Envoyé le {date}"
+    },
+    "buttons": {
+      "accept": "Accepter",
+      "reject": "Refuser",
+      "reset": "Réinitialiser"
+    },
+    "messages": {
+      "notSpecified": "Non spécifié",
+      "loading": "Chargement des demandes",
+      "empty": "Aucune demande ne correspond à cette vue.",
+      "fetchRequestsError": "Impossible de récupérer les demandes de démonstration.",
+      "fetchStatsError": "Impossible de récupérer les statistiques du tableau de bord.",
+      "invalidResponse": "Réponse invalide du serveur concernant les demandes de démonstration.",
+      "generalLoadError": "Une erreur s'est produite lors du chargement des données.",
+      "updateError": "Impossible de mettre à jour le statut de la réservation.",
+      "updateFailed": "Impossible de modifier le statut. Veuillez réessayer."
+    }
+  },
+  "Footer": {
+    "copyright": "© {year} Valopt. Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation"
+  }
+}

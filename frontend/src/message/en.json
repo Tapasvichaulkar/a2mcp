@@ -1,0 +1,935 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "assistant": "AI Assistant",
+    "contact": "Contact",
+    "admin": "Admin",
+    "language": "Français",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Hero": {
+    "platform": "ENTERPRISE AI AGENT PLATFORM",
+    "title": "Turn your business workflows into",
+    "highlight": "intelligent AI agents.",
+    "description": "A2MCP by Valopt helps businesses connect their tools, knowledge and AI agents to build smarter, more efficient workflows.",
+    "bookDemo": "Book a Demo",
+    "agents": {
+      "customerSupport": "Customer Support Agent",
+      "workspace": "AI Agent Workspace",
+      "connectedTools": "Connected Tools",
+      "aiAgent": "AI Agent",
+      "workflow": "AI Workflow Ready"
+    },
+    "availableAgents": "Available AI agents"
+  },
+  "Solutions": {
+    "label": "One Platform. All Solutions.",
+    "heading": "Your Modern Workforce,",
+    "highlight": "Redefined by Valopt AI.",
+    "items": {
+      "customerSupport": {
+        "title": "Customer Support",
+        "benefit": "Instant multi-channel resolution.",
+        "problem": "Siloed data restricts context.",
+        "chartTitle": "Instant Resolution (90% Green)",
+        "instantResolution": "Instant Resolution",
+        "manualSupport": "Manual Support"
+      },
+      "salesAssistant": {
+        "title": "Sales Assistant",
+        "benefit": "Automated lead qualification and scoring",
+        "problem": "Manual outreach is inconsistent and slow",
+        "chartTitle": "Lead Qualification Funnel"
+      },
+      "businessInsights": {
+        "title": "Business Insights",
+        "benefit": "Predict stockouts before they happen",
+        "problem": "Fragmented logistics data causes delays",
+        "chartTitle": "Predictive Stockout Flow"
+      },
+      "complianceOps": {
+        "title": "Compliance Ops",
+        "benefit": "Automated 24/7 auditing and compliance.",
+        "problem": "Manual processes leave compliance gaps.",
+        "auditingScore": "Auditing Score",
+        "automation": "Automation",
+        "zeroErrors": "Zero Errors"
+      }
+    },
+    "benefitLabel": "Benefit: ",
+    "problemLabel": "Problem: "
+  },
+  "BusinessIntelligence": {
+    "label": "Business Intelligence",
+    "titleStart": "Turn",
+    "highlight1": "Smarter Decisions into",
+    "middle": "Measurable",
+    "highlight2": "Business Growth.",
+    "description": "Measure the tangible impact of autonomous workforce implementation with integrated performance tracking.",
+    "stats": {
+      "autoResolution": {
+        "value": "85%",
+        "label": "Auto-resolution",
+        "description": "Of tickets resolved without human"
+      },
+      "efficiency": {
+        "value": "4.2x",
+        "label": "Efficiency gains",
+        "description": "Faster than traditional workflows"
+      }
+    },
+    "workflow": {
+      "customerMessage": "I need to check my booking status",
+      "aiAgent": "AI agent",
+      "ticketTitle": "Ticket #1024: Booking Status Check",
+      "status": "Status:",
+      "confirmed": "CONFIRMED",
+      "creationDate": "Creation Date:",
+      "assignedAgent": "Assigned Agent:",
+      "customer": "Customer:",
+      "customerName": "Sarah J.",
+      "timeAgo": "12m ago",
+      "summary": "Summary",
+      "ticketSummary": "Verified customer details. Current status: Confirmed (Seat 4A). Emailed confirmation.",
+      "connectedTools": "Connected tools",
+      "ticketSubmitted": "Ticket submitted",
+      "agentActions": "Agent assist actions"
+    },
+    "response": {
+      "title": "Response Options",
+      "summarize": "Summarize ticket",
+      "suggest": "Suggest Response",
+      "generateEmail": "Generate Email",
+      "close": "Close reply",
+      "typing": "Typing…",
+      "demoReply": "Demo reply",
+      "askLabel": "Ask me anything",
+      "placeholder": "Ask me anything...",
+      "send": "Send",
+      "replies": {
+        "summarize": "Sarah J. asked about her booking status. It is confirmed (Seat 4A) and a confirmation email was sent.",
+        "suggest": "Hi Sarah, your booking is confirmed and your seat is 4A. Can I help with anything else?",
+        "email": "Subject: Your booking is confirmed\n\nHi Sarah,\nYour booking is confirmed. Seat: 4A.\n\nThank you!",
+        "seat": "The seat on ticket #1024 is 4A.",
+        "emailSent": "A confirmation email has been sent to the customer.",
+        "confirmed": "Ticket #1024 is confirmed (Seat 4A).",
+        "customerName": "The customer on this ticket is Sarah J.",
+        "fallback": "This demo only knows about ticket #1024. Try asking about the booking status or seat."
+      }
+    }
+  },
+  "Sandbox": {
+    "greeting": "Hello! I'm the Valopt AI core. Ask me anything or try one of the quick prompts below.",
+    "quickPrompts": {
+      "summary": "Read my summary",
+      "coldEmail": "Start cold email draft",
+      "securityTickets": "Analyze my security tickets",
+      "turnOffMic": "Turn off microphone"
+    },
+    "microphoneOff": "Microphone is off.",
+    "voiceNotSupported": "Voice input isn't supported in this browser. Try Chrome or Edge.",
+    "liveSandbox": "Live Sandbox",
+    "titleStart": "Experience the",
+    "titleHighlight1": "Power",
+    "titleMiddle": "See the",
+    "titleHighlight2": "Possibilities",
+    "description": "Test Valopt AI Core in real time. Explore how it understands, thinks, and delivers results - instantly",
+    "assistantName": "Valopt AI Core",
+    "live": "LIVE",
+    "listening": "Listening…",
+    "voiceAssistantActive": "Voice Assistant Active",
+    "thinking": "Thinking…",
+    "inputPlaceholder": "Ask anything: summarize, classify, draft, analyze…",
+    "send": "Send",
+    "turnOnMicrophone": "Turn on microphone",
+    "turnOffMicrophone": "Turn off microphone",
+    "errorPrefix": "Error:"
+  },
+  "DataToResults": {
+    "label": "From Data to Results",
+    "titleStart": "From Your",
+    "titleHighlight1": "Data",
+    "titleMiddle": "to",
+    "titleHighlight2": "Business Results",
+    "description": "Your AI learns your business, understands every request, takes action, and keeps improving with every interaction.",
+    "steps": {
+      "connectData": {
+        "title": "Connect Data",
+        "text": "Sync with your CRM, docs, and help center with native integrations."
+      },
+      "trainAgent": {
+        "title": "Train Agent",
+        "text": "Our engine learns your brand voice and policy in minutes, not weeks."
+      },
+      "deployChannels": {
+        "title": "Deploy Channels",
+        "text": "Go live on Web, WhatsApp, Email, or Slack with a single click."
+      },
+      "monitorImprove": {
+        "title": "Monitor & Improve",
+        "text": "Real-time analytics help you fine-tune agent performance continuously."
+      }
+    }
+  },
+  "AgentsCarousel": {
+    "label": "A2mcp AI Agents",
+    "title": "One platform. Multiple agents.",
+    "highlight": "Unlimited possibilities.",
+    "description": "Smarter automation. Human-like intelligence. Real business impact.",
+    "carouselLabel": "A2mcp AI agents",
+    "featured": "Featured",
+    "outcomeLabel": "Outcome:",
+    "previousAgent": "Previous agent",
+    "nextAgent": "Next agent",
+    "inFocus": "in focus",
+    "agents": {
+      "support": {
+        "tag": "Support",
+        "title": "A2mcp Support Agent",
+        "text": "Resolves customer issues across chat, email, and voice while preserving brand tone and escalation logic.",
+        "chips": [
+          "Omnichannel ticket resolution",
+          "Smart escalation and SLA protection"
+        ],
+        "outcome": "Faster first response and fewer tickets reaching your team."
+      },
+      "voice": {
+        "tag": "Voice",
+        "title": "A2mcp Voice Agent",
+        "text": "Handles real-time voice conversations with natural flow, emotion awareness, and instant responses.",
+        "chips": [
+          "Customer calls and IVR replacement",
+          "Lead qualification via voice"
+        ],
+        "outcome": "Every call answered, 24/7, with no hold time."
+      },
+      "document": {
+        "tag": "Document",
+        "title": "A2mcp Document Agent",
+        "text": "Upload contracts, manuals, or policies and let A2mcp instantly analyze, summarize, and extract what matters.",
+        "chips": [
+          "Customer calls and IVR replacement",
+          "Lead qualification via voice"
+        ],
+        "outcome": "Zero manual searching with highly accurate context-aware responses."
+      },
+      "booking": {
+        "tag": "Schedules",
+        "title": "A2mcp Booking Agent",
+        "text": "Manages appointments end-to-end by checking availability, confirming slots, and handling changes automatically.",
+        "chips": [
+          "Appointment scheduling",
+          "Reschedules and reminders"
+        ],
+        "outcome": "Fewer no-shows and a calendar that fills itself."
+      },
+      "knowledge": {
+        "tag": "Knowledge",
+        "title": "A2mcp Knowledge Agent",
+        "text": "Turns your wiki, help center, and internal docs into instant answers for customers and teammates.",
+        "chips": [
+          "Internal help desk search and Q&A",
+          "Policy, wiki, and compliance assistant"
+        ],
+        "outcome": "Consistent answers pulled straight from your own sources."
+      }
+    }
+  },
+  "BuildSmarterAI": {
+    "brandLabel": "A2mcp AI 360",
+    "titleStart": "Build",
+    "titleHighlight1": "Smarter AI.",
+    "titleMiddle": "Transform Your",
+    "titleHighlight2": "Business.",
+    "description": "Drag, connect, and deploy autonomous agents visually. No code required. Wire data sources, reasoning engines, and delivery channels in minutes.",
+    "features": {
+      "workflow": {
+        "title": "Visual workflow canvas",
+        "text": "Connect agents with drag-and-drop"
+      },
+      "templates": {
+        "title": "Pre-built agent templates",
+        "text": "Start from 50+ ready-to-use blueprints"
+      },
+      "testing": {
+        "title": "Live iteration & testing",
+        "text": "Test in sandbox before deploying"
+      }
+    },
+    "builderTitle": "A2mcp Builder: Agent Canvas",
+    "nodes": {
+      "dataInput": {
+        "title": "Data Input",
+        "subtitle": "CRM / DB / API"
+      },
+      "aiCore": {
+        "title": "AI Agent Core",
+        "subtitle": "Reasoning engine"
+      },
+      "delivery": {
+        "title": "Delivery",
+        "subtitle": "Slack / Email / DB"
+      },
+      "toolCalls": {
+        "title": "Tool Calls",
+        "subtitle": "MCP / REST / SDK"
+      }
+    },
+    "active": "Active",
+    "connectedStatus": "4 nodes connected · Ready to deploy",
+    "deploy": "Deploy"
+  },
+  "A2mcpDashboard": {
+    "dashboard": "A2MCP Dashboard",
+    "titleStart": "Monitor",
+    "titleHighlight1": "Every Agent.",
+    "titleMiddle": "In",
+    "titleHighlight2": "Real Time.",
+    "description": "The A2MCP layer connects your agents to any Model Context Protocol tool, with full observability and control.",
+    "controlCenter": "A2MCP Control Center",
+    "live": "Live",
+    "lastSync": "Last sync:",
+    "justNow": "just now",
+    "refreshData": "Refresh data",
+    "stats": {
+      "activeAgents": "Active agents",
+      "mcpCalls": "MCP tool calls",
+      "avgResponse": "Avg response",
+      "successRate": "Success rate",
+      "thisWeek": "this week"
+    },
+    "table": {
+      "agent": "Agent",
+      "type": "Type",
+      "status": "Status",
+      "mcpCalls": "MCP calls",
+      "success": "Success",
+      "avgTime": "Avg time"
+    },
+    "statuses": {
+      "running": "Running",
+      "queued": "Queued",
+      "completed": "Completed"
+    },
+    "agents": {
+      "support": {
+        "name": "Support Agent #12",
+        "type": "Customer Support"
+      },
+      "compliance": {
+        "name": "Compliance Bot #3",
+        "type": "Compliance Ops"
+      },
+      "data": {
+        "name": "Data Synth #7",
+        "type": "Data Synthesis"
+      },
+      "workforce": {
+        "name": "Workforce Bot #5",
+        "type": "AI Workforce"
+      }
+    }
+  },
+  "IntegrationsSection": {
+    "label": "Seamless Integrations",
+    "titleStart": "Connect",
+    "titleHighlight1": "Everything.",
+    "titleMiddle": "Automate",
+    "titleHighlight2": "Anything.",
+    "description": "Valopt connects natively with over 200+ enterprise tools, databases, and APIs, ensuring your agents have the context they need from the first day.",
+    "integrations": {
+      "supportDesk": "Support desk",
+      "projectPlanning": "Project planning",
+      "cloudPlatform": "Cloud platform",
+      "aiAssistant": "AI assistant",
+      "dataWarehouse": "Data warehouse",
+      "docsNotes": "Docs and notes",
+      "documentDatabase": "Document database",
+      "languageModels": "Language models",
+      "aiAgents": "AI agents",
+      "teamChat": "Team chat",
+      "devops": "DevOps",
+      "deployments": "Deployments",
+      "marketingCrm": "Marketing CRM",
+      "aiModels": "AI models",
+      "issueTracking": "Issue tracking",
+      "spreadsheets": "Spreadsheets",
+      "marketplace": "Marketplace",
+      "salesCloud": "Sales cloud",
+      "salesPipeline": "Sales pipeline",
+      "sqlDatabase": "SQL database"
+    }
+  },
+  "EnterpriseSection": {
+    "label": "Enterprise Ready",
+    "titleStart": "Built for",
+    "titleHighlight": "reliability and scale",
+    "description": "Built on the principles of transparency and security. Your data stays yours, always.",
+    "cards": {
+      "privacy": {
+        "title": "Data Privacy",
+        "text": "We use proprietary, enterprise-grade LLMs with a strict zero-retention policy. Your private data is never used for external training, ensuring holistic data privacy.",
+        "stats": {
+          "retention": "Data retention",
+          "privateLlm": "Private LLM"
+        }
+      },
+      "compliance": {
+        "title": "Compliance",
+        "text": "Fully compliant with GDPR and SOC2 Type II global standards. We are verified to meet the highest regulatory requirements.",
+        "stats": {
+          "incidents": "Non-compliance incidents",
+          "regulatory": "Compliant regulatory"
+        }
+      },
+      "oversight": {
+        "title": "Human Oversight",
+        "text": "Human-in-the-loop controls for critical actions. You are always in command; define exactly when and how the AI assists.",
+        "stats": {
+          "criticalActions": "Autonomous critical actions",
+          "approval": "Human approval"
+        }
+      }
+    },
+    "artLabels": {
+      "gdpr": "GDPR",
+      "soc2": "SOC2",
+      "typeII": "Type II",
+      "auditLogs": "Audit Logs",
+      "securityPolicies": "Security Policies",
+      "vendorAssessments": "Vendor Assessments",
+      "regulatoryData": "Regulatory Data",
+      "aiPaths": "AI PATHS",
+      "humanPaths": "HUMAN PATHS",
+      "humanOverride": "Mandatory human override path",
+      "approve": "APPROVE",
+      "decisionPoint": "DECISION POINT"
+    }
+  },
+  "ImpactSection": {
+    "label": "Real-time Performance",
+    "titleStart": "Proven Impact for",
+    "titleHighlight": "Growth-Driven",
+    "titleEnd": "Teams",
+    "description": "Join teams that are improving engagement, shortening resolution times, and scaling support with Valopt AI.",
+    "stats": {
+      "engagement": {
+        "category": "Engagement",
+        "label": "Engagement Boost",
+        "note": "Industry: 50-70%"
+      },
+      "resolution": {
+        "category": "Resolution",
+        "label": "Instant Resolution",
+        "note": "vs Human Only"
+      },
+      "conversion": {
+        "category": "Conversion",
+        "label": "Conversion Lift",
+        "note": "$15 per deflection"
+      },
+      "support": {
+        "category": "Support",
+        "label": "Global Support",
+        "note": "942 responses"
+      }
+    }
+  },
+  "CtaSection": {
+    "label": "Start Your Journey",
+    "title": "Ready to dominate your market?",
+    "highlight": "Let's talk strategy.",
+    "description": "Join hundreds of forward-thinking enterprises building the future of work with Valopt AI.",
+    "bookDemo": "Book a Demo",
+    "talkSales": "Talk to Sales",
+    "perks": {
+      "noCard": "No credit card required",
+      "trial": "14-day free trial",
+      "cancel": "Cancel anytime"
+    }
+  },
+  "ContactInfo": {
+    "sectionLabel": "Contact information",
+    "emailUs": "Email us",
+    "linkedin": "LinkedIn",
+    "headquarters": "Headquarters",
+    "phone": "Phone"
+  },
+  "Contact": {
+    "heading": "Let's Connect Together",
+    "formTitle": "Send us a message",
+    "formDescription": "Fill in the form and a member of our team will get back to you within one business day.",
+    "fullName": "Full name",
+    "company": "Company",
+    "workEmail": "Work email",
+    "yourRole": "Your role",
+    "areaOfInterest": "Area of interest",
+    "selectOption": "Select an option",
+    "tellChallenge": "Tell us about your challenge",
+    "namePlaceholder": "Your full name",
+    "companyPlaceholder": "Company name",
+    "emailPlaceholder": "you@company.com",
+    "rolePlaceholder": "Chief Data Officer",
+    "messagePlaceholder": "Describe your current situation, the data you have, and what business outcomes you're aiming for...",
+    "sendMessage": "Send message",
+    "sending": "Sending...",
+    "messageSent": "Message sent",
+    "messageSuccess": "Thanks for reaching out. We'll reply within one business day.",
+    "sendError": "Unable to send message.",
+    "genericError": "Something went wrong. Please try again.",
+    "discoveryCall": "Book a discovery call",
+    "discoveryDescription": "30 minutes with one of our AI strategists. No prep required; bring your questions.",
+    "scheduleCall": "Schedule a call",
+    "whatHappensNext": "What happens next",
+    "steps": {
+      "review": {
+        "title": "We review your message",
+        "description": "Within 4 business hours"
+      },
+      "intro": {
+        "title": "Intro call scheduled",
+        "description": "One of our senior team members"
+      },
+      "proposal": {
+        "title": "Tailored proposal",
+        "description": "Based on your specific context"
+      }
+    },
+    "areas": {
+      "aiStrategy": "AI Strategy & Consulting",
+      "automation": "Process Automation",
+      "dataEngineering": "Data Engineering",
+      "machineLearning": "Machine Learning",
+      "customerExperience": "Customer Experience AI",
+      "other": "Other"
+    },
+    "modal": {
+      "meetingDuration": "30-minute meeting",
+      "requestReceived": "Request received!",
+      "bookTitle": "Book a discovery call",
+      "close": "Close popup",
+      "thankYou": "Thank you for booking!",
+      "successMessage": "Your discovery call request has been received. Our team will review your preferred date and time and contact you to confirm the meeting.",
+      "done": "Done",
+      "description": "Schedule 30 minutes with one of our AI strategists. No preparation required. Bring your questions and ideas.",
+      "chooseDate": "Choose your preferred date",
+      "chooseTime": "Choose your preferred time",
+      "selectTime": "Select a time",
+      "timezone": "Times are displayed in your local timezone.",
+      "discussion": "What would you like to discuss?",
+      "messagePlaceholder": "Tell us briefly about your AI requirements...",
+      "submitting": "Submitting request...",
+      "requestCall": "Request Discovery Call",
+      "confirmationNote": "Your meeting time will be confirmed by our team.",
+      "bookingError": "Unable to book your call."
+    }
+  },
+  "GlobalPresence": {
+    "badge": "Global presence",
+    "heading": "Where to find us",
+    "headquarters": "Headquarters",
+    "globalNetwork": "Global Network",
+    "paris": "Paris",
+    "worldwide": "Worldwide Presence",
+    "parisDescription": "Le Plessis-Robinson, Hauts-de-Seine, France",
+    "worldwideDescription": "Our network is rapidly expanding across borders. We are continuously building new global connections to bring our solutions to partners and clients worldwide.",
+    "parisImageAlt": "Eiffel Tower and the Seine at dusk in Paris",
+    "globalImageAlt": "Hand touching a glowing world map with network connections",
+    "parisFlagAlt": "France flag",
+    "indiaFlagAlt": "India flag"
+  },
+  "ContactInfoBar": {
+    "emailUs": "Email us",
+    "linkedin": "LinkedIn",
+    "headquarters": "Headquarters",
+    "phone": "Phone"
+  },
+  "FAQ": {
+    "badge": "Frequently asked",
+    "heading": "Common questions",
+    "items": [
+      {
+        "question": "What is an AI Assistant for customer support?",
+        "answer": "An AI Assistant is a specialized software tool designed to simulate human conversation and resolve user queries automatically. It uses natural language processing to understand intent and provide instant, accurate responses to customer needs."
+      },
+      {
+        "question": "How does the AI assistant improve customer support?",
+        "answer": "It answers common questions instantly, around the clock, so your team can focus on complex cases. Response times drop, answers stay consistent, and customers get help without waiting in a queue."
+      },
+      {
+        "question": "Can the AI assistant work with human support teams?",
+        "answer": "Yes. When a question needs a person, the assistant hands the conversation to your team along with the full context, so customers never have to repeat themselves."
+      },
+      {
+        "question": "Which channels does the AI assistant support?",
+        "answer": "It can run on your website chat, email, and the messaging apps your customers already use. All channels share the same knowledge base, so answers are consistent everywhere."
+      },
+      {
+        "question": "How easy is it to set up the AI assistant?",
+        "answer": "Setup is quick: connect your help content, review the assistant's answers, and go live. Our team guides you through each step and stays available after launch."
+      }
+    ]
+  },
+  "AgentShowcase": {
+    "badge": "Intelligent Agents ✦",
+    "heading": "Agents to Boost your sales and customer engagement in one place",
+    "planningTrip": "AI Agent planning trip",
+    "actions": "AI Actions",
+    "planItinerary": "Plan Itinerary",
+    "bookFlight": "Book Flight",
+    "setReminder": "Set Reminder",
+    "taskCompleted": "Task Completed",
+    "chatPlaceholder": "Type a message…",
+    "knowledgeBase": "Knowledge Base",
+    "knowledgeSources": [
+      "Internal Whitepapers & Documentation",
+      "Verified Industry Insights",
+      "Technical Product Guides"
+    ],
+    "syncing": "Syncing live updates",
+    "addKnowledgeSource": "Add knowledge source",
+    "sources": [
+      "Website",
+      "File",
+      "Snippet",
+      "Salesforce",
+      "Confluence",
+      "Zendesk",
+      "Amazon S3",
+      "Notion",
+      "Google Drive"
+    ],
+    "knowledgeSynthesis": "Knowledge Synthesis",
+    "complete": "Complete",
+    "orderHistory": "Order History",
+    "whiteTShirt": "White T-Shirt",
+    "reorder": "REORDER",
+    "averageOrderValue": "Average order value ↗",
+    "increase": "Increase",
+    "curatorPick": "☆ The curator’s pick",
+    "recommendationTitle": "Recommendation Based on Recent Purchase",
+    "products": [
+      {
+        "name": "Olive Crew",
+        "description": "Heavy fleece in an earthy tone"
+      },
+      {
+        "name": "Dusty Rose Hoodie",
+        "description": "Relaxed fit, soft-wash finish"
+      },
+      {
+        "name": "Midnight Pullover",
+        "description": "Structured, elevated comfort"
+      }
+    ],
+    "viewRecommendations": "View all recommendations →",
+    "revisedDelivery": "Revised Delivery Estimate",
+    "delayedOrder": "Order #SHP-9284 Delayed",
+    "nextStep": "Next Step: Logistics Update",
+    "newDeliveryWindow": "New Delivery Window",
+    "consignmentId": "CONSIGNMENT ID",
+    "eta": "ETA",
+    "trackingEvents": [
+      {
+        "time": "October 21, 09:15 AM",
+        "event": "Logistics Dispatch Initiated"
+      },
+      {
+        "time": "October 22, 08:30 AM",
+        "event": "Processed at Regional Sorting Center"
+      },
+      {
+        "time": "October 23, 11:30 AM",
+        "event": "Outbound for Final Destination"
+      }
+    ],
+    "autonomousValidation": "Autonomous Validation",
+    "verifyingInventory": "Verifying inventory and courier availability…",
+    "inboundEngagement": "Inbound Engagement Detected",
+    "priorityInquiry": "Priority inquiry regarding delivery schedule",
+    "liveAgent": "Live Agent",
+    "play": "▶ Play",
+    "pause": "❚❚ Pause",
+    "showAgent": "Show {name}",
+    "agents": {
+      "conversational": {
+        "name": "Conversational Agent",
+        "messages": [
+          "I’m looking for a 3-day itinerary for a relaxing trip to the mountains",
+          "I’ve curated a peaceful mountain escape for you! It includes sunrise yoga, guided nature walks, and spa sessions. Would you like me to book the lodge?",
+          "That sounds perfect, please proceed with the booking!"
+        ]
+      },
+      "knowledge": {
+        "name": "Knowledge Agent",
+        "messages": [
+          "Hello! How can I assist you with your project today?",
+          "What are the key shifts you are seeing right now?",
+          "Here are the key shifts we’re seeing right now:"
+        ]
+      },
+      "recommendation": {
+        "name": "Recommendation Agent",
+        "messages": [
+          "Welcome! I’m your product matching assistant. Tell me what you’re looking for, or show me a product you like.",
+          "I’m looking for a comfortable sweatshirt to go with my last order.",
+          "Here are three picks based on your recent purchase."
+        ]
+      },
+      "resolution": {
+        "name": "Resolution Agent",
+        "messages": [
+          "My order #SHP-9284 hasn’t arrived. It was supposed to be delivered two days ago.",
+          "I’ve identified a delay in Jersey City due to weather."
+        ]
+      }
+    }
+  },
+  "BusinessKnowledge": {
+    "heading": "Built Around Your Business Knowledge",
+    "subtitle": "AI That Knows Your Business Inside Out",
+    "description": "Valopt learns from your data, products, services, policies, and workflows to deliver responses that are accurate, relevant, and perfectly aligned with your goals and brand voice.",
+    "searchLabel": "What do you want?",
+    "searchPlaceholder": "What do you want?",
+    "inputs": [
+      [
+        "Your",
+        "Data"
+      ],
+      [
+        "Your",
+        "Products"
+      ],
+      [
+        "Your",
+        "Services"
+      ],
+      [
+        "Your",
+        "Policies"
+      ],
+      [
+        "Your",
+        "Workflows"
+      ],
+      [
+        "Your",
+        "Brand Voice"
+      ]
+    ],
+    "results": [
+      [
+        "Accurate",
+        "Responses"
+      ],
+      [
+        "Consistent",
+        "Voice"
+      ],
+      [
+        "Relevant",
+        "Answers"
+      ],
+      [
+        "Aligned",
+        "Goals"
+      ],
+      [
+        "Trusted",
+        "AI"
+      ],
+      [
+        "Business",
+        "Outcomes"
+      ]
+    ]
+  },
+  "KnowledgeCTA": {
+    "badge": "Enterprise Knowledge Engine ✦",
+    "heading": "Ready to activate your",
+    "highlight": "Intelligence Engine",
+    "description": "Start your 14-day free trial or speak with our AI solution expert for a custom enterprise integration plan.",
+    "button": "Talk to Sales"
+  },
+  "Capabilities": {
+    "heading": "One AI. Every Customer Interaction Handled",
+    "description": "Valopt AI Assistant engages customers online by understanding intent, responding instantly, and guiding them to the right answers or products.",
+    "features": [
+      [
+        "NLP Intent",
+        "Detector"
+      ],
+      [
+        "Sentiment",
+        "Analyzer"
+      ],
+      [
+        "Instant Knowledge",
+        "Retrieval"
+      ],
+      [
+        "Dynamic Product",
+        "Catalog"
+      ],
+      [
+        "Personalization",
+        "Engine"
+      ]
+    ],
+    "imageAlt": "Valopt AI assistant robot"
+  },
+  "HeroSection": {
+    "badge": "Enterprise-ready agentic AI ✦",
+    "headingStart": "Turn Your Website Into an",
+    "headingHighlight": "Intelligent Sales & Support Engine",
+    "description": "Valopt deploys an intelligent AI assistant on your website, trained on your data to engage customers.",
+    "bookDemo": "Book a Demo →",
+    "chatGreeting": "Hi! How can I help you today?",
+    "chatReply": "I’d like a demo.",
+    "weeklySchedule": "Weekly Schedule",
+    "month": "December 2026",
+    "strategySession": "Strategy Session Suggestion ✨",
+    "sessionDate": "Dec 11, 14:00 - 15:30",
+    "sessionName": "Demo on AI Assistant",
+    "productSuggestion": "Here are some products you might like",
+    "products": {
+      "headphones": "Headphones",
+      "watch": "Watch"
+    },
+    "customerImageAlt": "Happy customer using her phone"
+  },
+  "Results": {
+    "headingStart": "Results that move the",
+    "headingHighlight": "Revenue Needle",
+    "description": "Measurable outcomes from day one without rip-and-replace implementation.",
+    "stats": {
+      "roi": {
+        "value": "340%",
+        "label": "Average ROI"
+      },
+      "resolution": {
+        "value": "94%",
+        "label": "Autonomous Resolution Rate"
+      },
+      "response": {
+        "value": "<2s",
+        "label": "Time to First Response"
+      },
+      "workload": {
+        "value": "75%",
+        "label": "Agent Workload Reduction"
+      }
+    }
+  },
+  "Workflow": {
+    "badge": "How Valopt delivers ✦",
+    "heading": "Intelligent Assistance",
+    "description": "Understanding the Valopt Workflow: From Query to Solution",
+    "steps": {
+      "customerQuery": {
+        "title": "Customer Query",
+        "message": "I need a high-performance laptop specifically for data science workloads. Must handle large datasets and deep learning models locally.",
+        "voiceInput": "Voice input",
+        "verified": "Verified"
+      },
+      "intent": {
+        "title": "Intent Decomposition",
+        "intentLabel": "Intent:",
+        "productSearch": "Product Search",
+        "contextTokens": "Context tokens:",
+        "tokens": [
+          "Data Science",
+          "Deep Learning",
+          "Large Datasets"
+        ]
+      },
+      "selection": {
+        "title": "Selection Engine",
+        "description": "Scanning 14,000 SKUs… Evaluating GPU compute…"
+      },
+      "response": {
+        "title": "Valopt Response",
+        "note": "Recommendation details",
+        "imageAlt": "Desktop computer tower and monitor",
+        "recommendation": "Recommendation:",
+        "product": "NVIDIA RTX 4090 Workstation 16\", 64GB RAM, 2TB SSD."
+      }
+    }
+  },
+  "AdminLogin": {
+    "brandHeading": "Everything your team needs, in one place.",
+    "brandDescription": "Review demo requests, accept or decline them, and keep an eye on sandbox activity.",
+    "adminNotice": "Admin area. Authorized access only.",
+    "welcome": "Welcome back",
+    "description": "Sign in to open the admin dashboard.",
+    "email": "Email",
+    "emailPlaceholder": "admin@valopt.com",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "loginSuccess": "Login successful!",
+    "openingDashboard": "Opening dashboard",
+    "signingIn": "Signing in",
+    "signIn": "Sign in",
+    "backToWebsite": "Back to website",
+    "invalidCredentials": "Invalid email or password.",
+    "missingToken": "Login token was not received from the server.",
+    "backendError": "Unable to connect to the backend. Please make sure your backend server is running on port 5000.",
+    "generalError": "Something went wrong. Please try again."
+  },
+  "AdminDashboard": {
+    "brand": "A2MCP by Valopt",
+    "title": "Admin Dashboard",
+    "refresh": "Refresh data",
+    "logout": "Log out",
+    "welcome": "Welcome back 👋",
+    "description": "Here is what is happening with your demo requests.",
+    "stats": {
+      "demoRequests": "Demo requests",
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "sandboxConversations": "Sandbox conversations",
+      "today": "{count} today"
+    },
+    "requestsTitle": "Demo requests",
+    "searchPlaceholder": "Search name or email",
+    "searchLabel": "Search requests",
+    "filters": {
+      "all": "All",
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "rejected": "Rejected"
+    },
+    "table": {
+      "name": "Name",
+      "demoDate": "Demo date",
+      "message": "Message",
+      "status": "Status",
+      "actions": "Actions",
+      "sent": "Sent {date}"
+    },
+    "buttons": {
+      "accept": "Accept",
+      "reject": "Reject",
+      "reset": "Reset"
+    },
+    "messages": {
+      "notSpecified": "Not specified",
+      "loading": "Loading requests",
+      "empty": "No requests match this view.",
+      "fetchRequestsError": "Unable to fetch demo requests.",
+      "fetchStatsError": "Unable to fetch dashboard statistics.",
+      "invalidResponse": "Invalid demo requests response from backend.",
+      "generalLoadError": "Something went wrong while loading data.",
+      "updateError": "Could not update booking status.",
+      "updateFailed": "Could not update the status. Try again."
+    }
+  },
+  "Footer": {
+    "copyright": "© {year} Valopt. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}
